@@ -1,0 +1,276 @@
+{
+    "paracetamol": {
+      "generic_name": "Acetaminophen",
+      "brand_names": ["Tylenol", "Panadol", "Calpol", "Dolo"],
+      "category": "Analgesic and Antipyretic",
+      "description": "Paracetamol is a common pain reliever and fever reducer. It works by blocking the production of prostaglandins in the brain that cause pain and fever.",
+      "uses": [
+        "Relief of mild to moderate pain including headache, migraine, toothache, neuralgia, and period pain",
+        "Relief of symptoms of cold and flu",
+        "Reduction of fever"
+      ],
+      "dosage": {
+        "adults": "500-1000mg every 4-6 hours, maximum 4000mg per day",
+        "children_6_12": "250-500mg every 4-6 hours, maximum 2000mg per day",
+        "children_1_5": "120-250mg every 4-6 hours"
+      },
+      "side_effects": [
+        "Rare allergic reactions (skin rash, itching)",
+        "Liver damage with overdose",
+        "Nausea (rare at normal doses)"
+      ],
+      "precautions": [
+        "Do not exceed recommended dose",
+        "Avoid alcohol while taking paracetamol",
+        "Consult doctor if you have liver or kidney disease",
+        "Be cautious with other medications containing paracetamol"
+      ],
+      "active_ingredients": "Paracetamol 500mg",
+      "storage": "Store below 25°C in a dry place, away from direct sunlight"
+    },
+    "cefixime": {
+      "generic_name": "Cefixime",
+      "brand_names": ["Suprax", "Cefi", "Cefspan", "Taxim-O"],
+      "category": "Antibiotic (Cephalosporin)",
+      "description": "Cefixime is a third-generation cephalosporin antibiotic used to treat bacterial infections. It works by stopping the growth of bacteria.",
+      "uses": [
+        "Treatment of respiratory tract infections (bronchitis, pneumonia)",
+        "Urinary tract infections",
+        "Ear infections (otitis media)",
+        "Throat infections (pharyngitis, tonsillitis)",
+        "Gonorrhea"
+      ],
+      "dosage": {
+        "adults": "200-400mg once daily or divided into two doses",
+        "children": "8mg/kg body weight per day, divided into two doses"
+      },
+      "side_effects": [
+        "Diarrhea",
+        "Nausea and vomiting",
+        "Abdominal pain",
+        "Headache",
+        "Dizziness",
+        "Allergic reactions (rash, itching)"
+      ],
+      "precautions": [
+        "Complete the full course even if you feel better",
+        "Inform doctor of any allergies to penicillin or cephalosporins",
+        "May cause dizziness - avoid driving if affected",
+        "Not recommended during pregnancy unless necessary",
+        "Take with food to reduce stomach upset"
+      ],
+      "active_ingredients": "Cefixime 200mg or 400mg",
+      "storage": "Store at room temperature away from moisture and heat"
+    },
+    "ibuprofen": {
+      "generic_name": "Ibuprofen",
+      "brand_names": ["Advil", "Motrin", "Brufen", "Nurofen"],
+      "category": "Non-Steroidal Anti-Inflammatory Drug (NSAID)",
+      "description": "Ibuprofen is a non-steroidal anti-inflammatory drug (NSAID) that reduces pain, fever, and inflammation by blocking the production of prostaglandins.",
+      "uses": [
+        "Relief of mild to moderate pain (headache, dental pain, menstrual cramps)",
+        "Reduction of fever",
+        "Treatment of inflammation (arthritis, sprains, strains)",
+        "Relief of cold and flu symptoms"
+      ],
+      "dosage": {
+        "adults": "200-400mg every 4-6 hours, maximum 1200mg per day (OTC) or 3200mg per day (prescription)",
+        "children_6_12": "200mg every 6-8 hours, maximum 800mg per day",
+        "children_under_6": "Consult pediatrician for appropriate dosing"
+      },
+      "side_effects": [
+        "Stomach upset, heartburn",
+        "Nausea, vomiting",
+        "Dizziness, headache",
+        "Increased risk of bleeding",
+        "Kidney problems with long-term use",
+        "Increased cardiovascular risk with prolonged use"
+      ],
+      "precautions": [
+        "Take with food or milk to reduce stomach irritation",
+        "Avoid if you have stomach ulcers or bleeding disorders",
+        "Not recommended in last trimester of pregnancy",
+        "Use caution with asthma",
+        "Avoid alcohol while taking ibuprofen",
+        "Consult doctor if you have heart, liver, or kidney disease"
+      ],
+      "active_ingredients": "Ibuprofen 200mg, 400mg, or 600mg",
+      "storage": "Store at room temperature away from moisture and heat"
+    },
+    "amoxicillin": {
+      "generic_name": "Amoxicillin",
+      "brand_names": ["Amoxil", "Trimox", "Moxatag", "Novamox"],
+      "category": "Antibiotic (Penicillin)",
+      "description": "Amoxicillin is a penicillin-type antibiotic that fights bacteria in the body. It is used to treat many different types of bacterial infections.",
+      "uses": [
+        "Treatment of respiratory tract infections",
+        "Ear, nose, and throat infections",
+        "Urinary tract infections",
+        "Skin and soft tissue infections",
+        "Dental infections",
+        "Prevention of endocarditis in certain procedures"
+      ],
+      "dosage": {
+        "adults": "250-500mg every 8 hours or 500-875mg every 12 hours",
+        "children": "20-40mg/kg body weight per day, divided into 3 doses"
+      },
+      "side_effects": [
+        "Diarrhea",
+        "Nausea and vomiting",
+        "Skin rash",
+        "Yeast infections",
+        "Allergic reactions (hives, difficulty breathing)",
+        "Stomach pain"
+      ],
+      "precautions": [
+        "Inform doctor of any penicillin allergies",
+        "Complete the full course of treatment",
+        "May reduce effectiveness of birth control pills",
+        "Take at evenly spaced intervals",
+        "Can be taken with or without food",
+        "Seek immediate help if severe allergic reaction occurs"
+      ],
+      "active_ingredients": "Amoxicillin 250mg, 500mg, or 875mg",
+      "storage": "Store at room temperature. Liquid suspension should be refrigerated and discarded after 14 days"
+    },
+    "omeprazole": {
+      "generic_name": "Omeprazole",
+      "brand_names": ["Prilosec", "Losec", "Omez", "Omesec"],
+      "category": "Proton Pump Inhibitor (PPI)",
+      "description": "Omeprazole is a proton pump inhibitor that decreases the amount of acid produced in the stomach. It is used to treat symptoms of gastroesophageal reflux disease (GERD) and other conditions involving excessive stomach acid.",
+      "uses": [
+        "Treatment of gastroesophageal reflux disease (GERD)",
+        "Healing of erosive esophagitis",
+        "Treatment and prevention of stomach ulcers",
+        "Treatment of Zollinger-Ellison syndrome",
+        "Treatment of H. pylori infection (in combination with antibiotics)"
+      ],
+      "dosage": {
+        "adults": "20-40mg once daily, taken before meals",
+        "children_1_16": "Dosage based on weight, typically 10-20mg once daily"
+      },
+      "side_effects": [
+        "Headache",
+        "Abdominal pain",
+        "Nausea, vomiting",
+        "Diarrhea or constipation",
+        "Gas and flatulence",
+        "Long-term use may cause vitamin B12 deficiency",
+        "Increased risk of bone fractures with prolonged use"
+      ],
+      "precautions": [
+        "Take 30-60 minutes before meals",
+        "Swallow capsules whole, do not crush or chew",
+        "May take 1-4 days to feel full effect",
+        "Long-term use may increase risk of infections",
+        "Inform doctor if you have liver disease",
+        "May interact with other medications"
+      ],
+      "active_ingredients": "Omeprazole 20mg or 40mg",
+      "storage": "Store at room temperature away from moisture and heat"
+    },
+    "metformin": {
+      "generic_name": "Metformin",
+      "brand_names": ["Glucophage", "Glumetza", "Fortamet", "Glycomet"],
+      "category": "Antidiabetic (Biguanide)",
+      "description": "Metformin is an oral diabetes medication that helps control blood sugar levels. It works by decreasing glucose production in the liver and improving insulin sensitivity.",
+      "uses": [
+        "Treatment of type 2 diabetes mellitus",
+        "Prevention of type 2 diabetes in high-risk patients",
+        "Management of polycystic ovary syndrome (PCOS) - off-label use"
+      ],
+      "dosage": {
+        "adults": "500-1000mg twice daily with meals, can be increased up to 2000-2550mg per day",
+        "children_10_and_above": "500mg twice daily, can be increased based on response"
+      },
+      "side_effects": [
+        "Nausea, vomiting",
+        "Diarrhea",
+        "Stomach upset",
+        "Metallic taste in mouth",
+        "Vitamin B12 deficiency with long-term use",
+        "Rare but serious: lactic acidosis"
+      ],
+      "precautions": [
+        "Take with meals to reduce stomach upset",
+        "Avoid excessive alcohol consumption",
+        "Monitor kidney function regularly",
+        "Stop before surgery or radiological procedures with contrast",
+        "Not recommended if you have severe kidney or liver disease",
+        "May cause low blood sugar when combined with other diabetes medications"
+      ],
+      "active_ingredients": "Metformin hydrochloride 500mg, 850mg, or 1000mg",
+      "storage": "Store at room temperature away from moisture, heat, and light"
+    },
+    "aspirin": {
+      "generic_name": "Acetylsalicylic Acid",
+      "brand_names": ["Bayer Aspirin", "Ecotrin", "Disprin", "Ecosprin"],
+      "category": "Non-Steroidal Anti-Inflammatory Drug (NSAID) / Antiplatelet",
+      "description": "Aspirin is a salicylate drug used to reduce pain, fever, and inflammation. Low-dose aspirin is also used to prevent blood clots in people at risk of heart attack or stroke.",
+      "uses": [
+        "Relief of mild to moderate pain",
+        "Reduction of fever",
+        "Treatment of inflammation (arthritis)",
+        "Prevention of heart attack and stroke (low-dose)",
+        "Treatment of acute coronary syndrome"
+      ],
+      "dosage": {
+        "pain_fever": "325-650mg every 4-6 hours, maximum 4000mg per day",
+        "cardiovascular_prevention": "75-325mg once daily",
+        "children": "Not recommended under 12 years due to Reye's syndrome risk"
+      },
+      "side_effects": [
+        "Stomach upset, heartburn",
+        "Nausea",
+        "Increased bleeding risk",
+        "Stomach ulcers with prolonged use",
+        "Allergic reactions (asthma attacks in sensitive individuals)",
+        "Ringing in ears with high doses"
+      ],
+      "precautions": [
+        "Take with food or milk to reduce stomach irritation",
+        "Avoid if you have bleeding disorders or stomach ulcers",
+        "Not for children under 12 due to Reye's syndrome risk",
+        "Consult doctor before surgery - may need to stop 7 days before",
+        "Avoid in third trimester of pregnancy",
+        "Inform doctor if you have asthma"
+      ],
+      "active_ingredients": "Acetylsalicylic acid 75mg, 150mg, 300mg, or 325mg",
+      "storage": "Store at room temperature away from moisture and heat"
+    },
+    "cetirizine": {
+      "generic_name": "Cetirizine",
+      "brand_names": ["Zyrtec", "Cetrine", "Alerid", "Okacet"],
+      "category": "Antihistamine",
+      "description": "Cetirizine is a second-generation antihistamine used to relieve allergy symptoms. It works by blocking histamine, a substance in the body that causes allergic symptoms.",
+      "uses": [
+        "Relief of hay fever (allergic rhinitis) symptoms",
+        "Relief of chronic urticaria (hives)",
+        "Relief of itching and redness due to allergies",
+        "Treatment of allergic conjunctivitis"
+      ],
+      "dosage": {
+        "adults_and_children_6_plus": "5-10mg once daily",
+        "children_2_5": "2.5-5mg once daily",
+        "elderly_or_kidney_impairment": "5mg once daily"
+      },
+      "side_effects": [
+        "Drowsiness (less common than first-generation antihistamines)",
+        "Dry mouth",
+        "Headache",
+        "Fatigue",
+        "Dizziness",
+        "Nausea"
+      ],
+      "precautions": [
+        "May cause drowsiness - use caution when driving",
+        "Avoid alcohol as it may increase drowsiness",
+        "Use with caution if you have kidney disease",
+        "Consult doctor if pregnant or breastfeeding",
+        "Can be taken with or without food",
+        "Less sedating than older antihistamines but individual responses vary"
+      ],
+      "active_ingredients": "Cetirizine hydrochloride 5mg or 10mg",
+      "storage": "Store at room temperature away from moisture and heat"
+    }
+  }

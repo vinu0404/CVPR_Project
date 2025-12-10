@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+openai
+pydantic
+tiktoken
+python-dotenv
+requests
+Pillow
+numpy
+torch
+opencv-python

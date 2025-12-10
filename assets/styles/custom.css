@@ -1,0 +1,417 @@
+/* Medical Theme Custom Styles for Chainlit */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Root Variables - Medical Theme */
+:root {
+    --medical-primary: #0066CC;
+    --medical-primary-dark: #0052A3;
+    --medical-secondary: #00A859;
+    --medical-secondary-dark: #008A47;
+    --medical-background: #F5F9FC;
+    --medical-card: #FFFFFF;
+    --medical-border: #E0E8F0;
+    --medical-text: #1A1A1A;
+    --medical-text-light: #6B7280;
+    --medical-shadow: rgba(0, 102, 204, 0.08);
+    --medical-shadow-hover: rgba(0, 102, 204, 0.15);
+    --medical-error: #FF6B6B;
+    --medical-warning: #FFA500;
+    --medical-success: #00A859;
+}
+
+/* Global Styles */
+* {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, var(--medical-background) 0%, #E8F2F7 100%);
+    color: var(--medical-text);
+}
+
+/* Hide Chat Input - Upload Only Interface */
+#chat-input,
+.chat-input-container,
+[class*="chatInput"] {
+    display: none !important;
+}
+
+/* Header Styling */
+.app-header,
+[class*="header"],
+header {
+    background: var(--medical-card) !important;
+    border-bottom: 2px solid var(--medical-border) !important;
+    box-shadow: 0 2px 8px var(--medical-shadow) !important;
+    padding: 1rem 2rem !important;
+}
+
+.app-header h1 {
+    color: var(--medical-primary) !important;
+    font-weight: 700 !important;
+    font-size: 1.5rem !important;
+}
+
+/* Main Container */
+#main-container,
+.main-container,
+[class*="mainContainer"] {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+/* Upload Area Styling */
+.upload-area,
+[class*="upload"],
+.file-upload-area {
+    background: var(--medical-card);
+    border: 3px dashed var(--medical-primary);
+    border-radius: 16px;
+    padding: 3rem 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin: 2rem 0;
+    cursor: pointer;
+}
+
+.upload-area:hover {
+    border-color: var(--medical-secondary);
+    background: linear-gradient(135deg, #F0F8FF 0%, #E8F5F0 100%);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px var(--medical-shadow-hover);
+}
+
+.upload-area svg,
+.upload-area i {
+    color: var(--medical-primary);
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* Upload Button */
+button[type="submit"],
+.upload-button,
+[class*="uploadButton"] {
+    background: linear-gradient(135deg, var(--medical-primary) 0%, var(--medical-primary-dark) 100%);
+    color: white !important;
+    border: none;
+    border-radius: 12px;
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 102, 204, 0.3);
+    margin: 1rem 0;
+}
+
+button[type="submit"]:hover,
+.upload-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 102, 204, 0.4);
+    background: linear-gradient(135deg, var(--medical-primary-dark) 0%, #003D7A 100%);
+}
+
+button[type="submit"]:active {
+    transform: translateY(0);
+}
+
+/* Message Container */
+.message,
+[class*="message"],
+.step {
+    background: var(--medical-card);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-left: 4px solid var(--medical-primary);
+    box-shadow: 0 2px 8px var(--medical-shadow);
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* User Message */
+.message.user-message,
+[class*="userMessage"] {
+    background: linear-gradient(135deg, #E8F4FF 0%, #D6EBFF 100%);
+    border-left-color: var(--medical-secondary);
+}
+
+/* Assistant Message */
+.message.assistant-message,
+[class*="assistantMessage"] {
+    background: var(--medical-card);
+    border-left-color: var(--medical-primary);
+}
+
+/* Medicine Info Sections */
+h2, h3, h4 {
+    color: var(--medical-primary);
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--medical-border);
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Lists */
+ul, ol {
+    margin: 0.5rem 0;
+    padding-left: 1.5rem;
+}
+
+li {
+    margin: 0.5rem 0;
+    line-height: 1.6;
+}
+
+/* Code and Pre blocks */
+code {
+    background: #F0F4F8;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.9em;
+    color: var(--medical-primary);
+}
+
+pre {
+    background: #F0F4F8;
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-x: auto;
+    border-left: 3px solid var(--medical-primary);
+}
+
+/* Loading Spinner */
+.loading,
+[class*="loading"],
+.spinner {
+    border: 3px solid var(--medical-border);
+    border-top: 3px solid var(--medical-primary);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 2rem auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Success Indicator */
+.success,
+[class*="success"] {
+    background: linear-gradient(135deg, var(--medical-success) 0%, var(--medical-secondary-dark) 100%);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 4px 12px rgba(0, 168, 89, 0.3);
+}
+
+/* Error Indicator */
+.error,
+[class*="error"] {
+    background: linear-gradient(135deg, var(--medical-error) 0%, #EE5555 100%);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+}
+
+/* Warning Indicator */
+.warning,
+[class*="warning"] {
+    background: linear-gradient(135deg, var(--medical-warning) 0%, #FF8C00 100%);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 4px 12px rgba(255, 165, 0, 0.3);
+}
+
+/* Info Box - Medical Disclaimer */
+.info-box,
+[class*="disclaimer"] {
+    background: #FFF9E6;
+    border: 2px solid #FFC107;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    color: #856404;
+}
+
+/* Links */
+a {
+    color: var(--medical-primary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--medical-primary-dark);
+    text-decoration: underline;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--medical-background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--medical-primary);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--medical-primary-dark);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .upload-area {
+        padding: 2rem 1rem;
+    }
+    
+    button[type="submit"],
+    .upload-button {
+        padding: 0.875rem 2rem;
+        font-size: 1rem;
+    }
+    
+    .message {
+        padding: 1rem;
+    }
+    
+    h2 {
+        font-size: 1.25rem;
+    }
+    
+    h3 {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #main-container {
+        padding: 1rem 0.5rem;
+    }
+    
+    .upload-area {
+        padding: 1.5rem 1rem;
+    }
+    
+    button[type="submit"],
+    .upload-button {
+        width: 100%;
+        padding: 1rem;
+    }
+}
+
+/* File Preview */
+.file-preview {
+    background: var(--medical-card);
+    border: 1px solid var(--medical-border);
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.file-preview img {
+    max-width: 100px;
+    max-height: 100px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: var(--medical-border);
+    border-radius: 3px;
+    overflow: hidden;
+    margin: 1rem 0;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--medical-primary) 0%, var(--medical-secondary) 100%);
+    transition: width 0.3s ease;
+    animation: progressAnimation 1.5s ease-in-out infinite;
+}
+
+@keyframes progressAnimation {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+/* Badges */
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin: 0.25rem;
+}
+
+.badge-primary {
+    background: var(--medical-primary);
+    color: white;
+}
+
+.badge-secondary {
+    background: var(--medical-secondary);
+    color: white;
+}
+
+.badge-info {
+    background: #17A2B8;
+    color: white;
+}
